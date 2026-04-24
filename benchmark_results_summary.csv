@@ -1,0 +1,6 @@
+query_id,query,duckdb
+1,Narrow aggregation,13.268700000177583
+2,Wide aggregation,93.38816666665177
+3,Point lookup,30.499999999847205
+4,Date-range filter + aggregation,13.185100000252229
+5,JOIN + aggregation,62.717200000103425

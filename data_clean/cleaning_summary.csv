@@ -1,0 +1,3 @@
+dataset,rows,columns,path
+listings,38597,61,data_clean\listings_clean.parquet
+past_rates,452395,17,data_clean\past_rates_clean.parquet

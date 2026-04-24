@@ -1,0 +1,3 @@
+dataset,invalid_listing_id_rows,rows_dropped_by_filters,duplicates_dropped,rows_before,rows_after,invalid_date_rows,out_of_range_occupancy_rows,negative_revenue_rows
+listings,336,336,0,38933,38597,,,
+past_rates,0,0,0,452395,452395,0.0,0.0,0.0
